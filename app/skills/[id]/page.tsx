@@ -6,7 +6,7 @@ import { ShareAndDelete } from '@/components/share'
 import { loginMethod } from '@/lib/auth'
 import { billing, session } from '@/lib/server'
 
-export const metadata: Metadata = { title: 'skillを編集' }
+export const metadata: Metadata = { title: 'skillを編集', robots: { index: false } }
 
 export default async function Edit({ params }: { params: Promise<{ id: string }> }) {
   const s = await session()

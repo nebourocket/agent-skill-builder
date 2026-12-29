@@ -6,7 +6,7 @@ import { Sheet } from '@/components/sheet'
 import { planOf, session } from '@/lib/server'
 import { MAX_VERSIONS } from '@/lib/store'
 
-export const metadata: Metadata = { title: '履歴' }
+export const metadata: Metadata = { title: '履歴', robots: { index: false } }
 const time = new Intl.DateTimeFormat('ja-JP', { dateStyle: 'medium', timeStyle: 'short', timeZone: 'Asia/Tokyo' })
 
 export default async function History({ params, searchParams }: { params: Promise<{ id: string }>; searchParams: Promise<{ v?: string }> }) {

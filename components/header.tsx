@@ -10,6 +10,7 @@ export async function Header() {
       <Link href="/" className="wordmark">てほん</Link>
       <nav>
         {s && <Link href="/">自分のskill</Link>}
+        <Link href="/guide">書き方</Link>
         {billing && <Link href="/pricing">料金</Link>}
         {s ? <LogoutButton /> : <LoginButton method={loginMethod} className="text" />}
       </nav>

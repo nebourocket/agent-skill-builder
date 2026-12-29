@@ -48,6 +48,17 @@ h2 { font-size: 1.35rem; }
 .welcome h1 { font-size: clamp(2rem, 4vw, 3.25rem); word-break: keep-all; }
 .welcome .sheet pre { max-height: 32rem; }
 
+/* 読み物のページ */
+.prose { max-width: 48rem; gap: 1rem; }
+.prose h1 { text-wrap: balance; }
+.prose th code { white-space: nowrap; }
+.prose h2 { margin-top: 2.25rem; }
+.prose ul { list-style: disc; padding-left: 1.4rem; display: grid; gap: 0.4rem; }
+.prose .primary { margin: 0.75rem 0; }
+.prose .sheet pre { padding-bottom: 1.75rem; }
+.welcome + .prose { max-width: 80rem; padding-top: 0; }
+code { font-family: var(--mono), 'BIZ UDGothic', ui-monospace, monospace; }
+
 .skills { background: #fff; border-top: 3px solid var(--cover); }
 .skills li { padding: 1.1rem 1.5rem; border-bottom: 1px solid var(--rule); }
 .skills a { font-weight: 700; font-size: 1.125rem; }
