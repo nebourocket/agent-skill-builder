@@ -9,7 +9,7 @@ if (!url) {
 }
 
 const dir = new URL('../migrations/', import.meta.url)
-const client = new pg.Client({ connectionString: url })
+const client = new pg.Client({ connectionString: url.replace('sslmode=require', 'sslmode=verify-full') })
 await client.connect()
 try {
   await client.query('begin')
